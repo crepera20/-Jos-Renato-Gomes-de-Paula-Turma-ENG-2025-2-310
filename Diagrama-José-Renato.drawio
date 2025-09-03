@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36" version="28.1.2">
+  <diagram name="Qualificação de Leads" id="XJ-sgZ0FrHxnxHVOzWNX">
+    <mxGraphModel dx="925" dy="491" grid="1" gridSize="9" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="20000" pageHeight="20000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OKYl65n0ivIXbCNX7b40-1" value="Entrada do Lead" style="shape=rectangle;rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="348" y="198" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-2" value="Captura de Informações" style="shape=rectangle;rounded=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="348" y="278" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-3" value="Pré-qualificação (Marketing)" style="shape=rhombus;rounded=0;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="348" y="358" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-4" value="Descartado / Nutrição" style="shape=rectangle;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="568" y="373" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-5" value="Qualificação de Vendas" style="shape=rhombus;rounded=0;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="348" y="478" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-6" value="Nutrição (Campanhas)" style="shape=rectangle;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="568" y="493" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-7" value="Oportunidade" style="shape=rectangle;rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="348" y="598" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-8" value="Cliente Ganho" style="shape=rectangle;rounded=1;fillColor=#cce5ff;strokeColor=#2a7fff;" vertex="1" parent="1">
+          <mxGeometry x="252" y="698" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-9" value="Cliente Perdido" style="shape=rectangle;rounded=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="450" y="698" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-10" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-1" target="OKYl65n0ivIXbCNX7b40-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-11" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-2" target="OKYl65n0ivIXbCNX7b40-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-12" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-3" target="OKYl65n0ivIXbCNX7b40-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="220" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-13" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-3" target="OKYl65n0ivIXbCNX7b40-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-14" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-5" target="OKYl65n0ivIXbCNX7b40-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-15" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-5" target="OKYl65n0ivIXbCNX7b40-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-16" style="exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-7" target="OKYl65n0ivIXbCNX7b40-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OKYl65n0ivIXbCNX7b40-17" style="exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="OKYl65n0ivIXbCNX7b40-7" target="OKYl65n0ivIXbCNX7b40-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
